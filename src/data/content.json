@@ -1,0 +1,76 @@
+{
+  "profile": {
+    "name": "Muhammad Farel",
+    "profession": "Profesional Prompt Engineer",
+    "profile_photo": "https://ui-avatars.com/api/?name=User&background=random&size=200",
+    "description": "Saya adalah Profesional Prompt Engineering yang berfokus pada merancang prompt berkualitas tinggi untuk menghasilkan output AI yang akurat, kreatif, dan efektif. Saya membantu mengoptimalkan penggunaan AI seperti ChatGPT, Gemini, dan berbagai model AI lainnya untuk kebutuhan bisnis, edukasi, maupun pengembangan produk digital.",
+    "cv_link": "#"
+  },
+  "contact": {
+    "email": "farelmohammad449@gmail.com",
+    "whatsapp": "085894091815",
+    "instagram": "https://instagram.com/ffrrell",
+    "linkedin": "https://linkedin.com/in/muhammad-farel-b49344375",
+    "github": "https://github.com/Muhammad-Farel-24"
+  },
+  "skills": [
+    {
+      "name": "React / Next.js",
+      "level": 90
+    },
+    {
+      "name": "TypeScript",
+      "level": 85
+    },
+    {
+      "name": "Tailwind CSS",
+      "level": 95
+    }
+  ],
+  "tools": [
+    "VS Code",
+    "Figma",
+    "Git"
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "project_title": "E-Commerce Modern",
+      "project_description": "Platform belanja online dengan fitur lengkap.",
+      "project_image": "https://images.unsplash.com/photo-1557821552-17105176677c?w=800&q=80",
+      "project_demo_link": "https://demo.com",
+      "project_github_link": "https://github.com",
+      "technologies_used": [
+        "Next.js",
+        "Tailwind",
+        "Supabase"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "1",
+      "posisi": "Senior Developer",
+      "perusahaan": "Tech Solutions Inc.",
+      "tahun": "2022 - Sekarang",
+      "deskripsi": "Memimpin tim frontend untuk membangun aplikasi SaaS berskala besar."
+    },
+    {
+      "id": "1771816444270",
+      "posisi": "Posisi Baru",
+      "perusahaan": "PT.MENCARI CINTA SEJATI",
+      "tahun": "2026-KIAMAT",
+      "deskripsi": "SUKSES"
+    }
+  ],
+  "articles": [
+    {
+      "id": "1",
+      "title": "Membangun Portfolio Next.js",
+      "cover_image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80",
+      "content": "Isi konten artikel lengkap di sini...",
+      "article_link": "https://medium.com",
+      "date": "2024-02-23"
+    }
+  ]
+}
